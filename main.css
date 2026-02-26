@@ -1,0 +1,148 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Marquee */
+.marquee {
+    background: black;
+    color: gold;
+    padding: 8px;
+    font-weight: bold;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+    border-bottom: 2px solid #eee;
+}
+
+.logo h1 {
+    color: black;
+}
+
+.logo p {
+    font-size: 14px;
+    color: gray;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://via.placeholder.com/1200x500') no-repeat center center/cover;
+    color: white;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Products */
+#products {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product {
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 250px;
+}
+
+.product img {
+    width: 100%;
+}
+
+.product h3 {
+    margin: 10px 0;
+}
+
+/* Board */
+#board {
+    padding: 60px 50px;
+    background: #f8f8f8;
+    text-align: center;
+}
+
+.board-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.member img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+/* Event */
+#event {
+    padding: 60px 50px;
+    text-align: center;
+}
+
+.event-box {
+    border: 2px solid gold;
+    padding: 30px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.event-box button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+}
